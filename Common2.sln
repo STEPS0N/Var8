@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.37314.3 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common2", "Common2\Common2.csproj", "{1D341BBE-124E-4D61-A4C6-1C74E97BFD2F}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Parser", "Parser\Parser.csproj", "{190DB18B-5377-4D31-B227-99EC743488B0}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{1D341BBE-124E-4D61-A4C6-1C74E97BFD2F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1D341BBE-124E-4D61-A4C6-1C74E97BFD2F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1D341BBE-124E-4D61-A4C6-1C74E97BFD2F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{190DB18B-5377-4D31-B227-99EC743488B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{190DB18B-5377-4D31-B227-99EC743488B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{190DB18B-5377-4D31-B227-99EC743488B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{190DB18B-5377-4D31-B227-99EC743488B0}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
